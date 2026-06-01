@@ -1,0 +1,79 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: url("https://png.pngtree.com/background/20250111/original/pngtree-nice-hd-background-cb-picture-image_15490588.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.text {
+    font-size: 2rem;
+    color: white;
+    text-shadow: 2px 15px 4px rgba(0, 0, 0, 0.7);
+    margin-bottom: 200px;
+    font-family: 'Arial', sans-serif;
+}
+
+.ano {
+    font-size: 1.5rem;
+    padding: 14px 34px;
+    background: linear-gradient(45deg, #e20c0c, #f06595);
+    text-shadow: 2px 15px 4px rgba(0, 0, 0, 0.7);
+    font-family: 'Arial', sans-serif;
+    border: black 3px solid;
+    border-radius: 10px;
+    transition: 0.5s ease;
+    margin-right: 300px;
+}
+
+.ne {
+    font-size: 1.5rem;
+    padding: 14px 34px;
+    background: linear-gradient(45deg, #40a735, #a4ff82);
+    text-shadow: 2px 15px 4px rgba(0, 0, 0, 0.7);
+    font-family: 'Arial', sans-serif;
+    border: black 3px solid;
+    border-radius: 10px;
+    transition: 0.5s ease;
+    margin-bottom: 200px;
+    margin-right: -300px;
+    transform: translateY(-60px);
+}
+
+@media (max-width: 600px) {
+    .ano, .ne {
+        margin-right: 0;
+        transform: translateY(0);
+    }
+
+    .text {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 400px) {
+    .text {
+        font-size: 20px;
+    }
+}
+
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    display: none;
+    z-index: 1000;
+    font-family: 'Arial', sans-serif;
+    font-size: 1.5rem;
+}
